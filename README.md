@@ -21,7 +21,7 @@
 ## Raphael Okuyama — Desenvolvedor Full-Stack (TypeScript · Next.js · NestJS)
 
 Construo e mantenho **software em produção com usuário real pagando**: hoje desenvolvo, em dupla,
-a **IMACARDIOS**, plataforma B2B de telecardiologia que roda em 42 clínicas e assina mais de 2.000 laudos
+a **IMACARDIOS**, plataforma B2B de telecardiologia que roda em 53 clínicas e assina mais de 5.000 laudos
 por mês. Formado em Engenharia de Computação pela FACENS (Dez/2026), com foco em Clean Architecture,
 testes automatizados e segurança sob LGPD.
 
@@ -36,7 +36,7 @@ testes automatizados e segurança sob LGPD.
 
 Plataforma de telemedicina e telelaudos para redes de saúde no Brasil e LATAM.
 
-- Sustento **2.000+ laudos assinados/mês para 42 clínicas e 10+ cardiologistas** sem vazamento de dados
+- Sustento **5.000+ laudos assinados/mês para 53 clínicas e 10+ cardiologistas** sem vazamento de dados
   entre contas, projetando uma arquitetura **multi-tenant** com isolamento por clínica e **RBAC** por perfil.
 - Encurtei o ciclo *upload → revisão → assinatura* a um único fluxo operacional, entregando um painel com
   **fila priorizada por urgência e SLA em tempo real** para a equipe de operação.
@@ -87,7 +87,7 @@ Plataforma de ensino no estilo Netflix, com trilhas de estudo e player integrado
 ## Experiência
 
 **Desenvolvedor Full-Stack Freelance** — IMACARDIOS · `Mai/2026 – atual`
-- Entreguei e opero um produto comercial em produção usado por **42 clínicas**, conduzindo em dupla o ciclo
+- Entreguei e opero um produto comercial em produção usado por **53 clínicas**, conduzindo em dupla o ciclo
   completo: levantamento de requisitos com o cliente, arquitetura, implementação, deploy e evolução.
 
 **Prefeitura de Mairinque** — Estagiário de Desenvolvimento de Software e TI · `Fev/2025 – Dez/2026`

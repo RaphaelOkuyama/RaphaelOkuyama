@@ -21,7 +21,7 @@
 ## Raphael Okuyama — Full-Stack Developer (TypeScript · Next.js · NestJS)
 
 I build and run **production software with real paying users**: I'm one of the two developers behind
-**IMACARDIOS**, a B2B tele-cardiology platform running in 42 clinics and signing 2,000+ medical reports
+**IMACARDIOS**, a B2B tele-cardiology platform running in 53 clinics and signing 5,000+ medical reports
 a month. Computer Engineering graduate from FACENS, Brazil (Dec/2026), focused on Clean
 Architecture, automated testing and healthcare-grade data protection (Brazilian LGPD).
 
@@ -36,7 +36,7 @@ Architecture, automated testing and healthcare-grade data protection (Brazilian 
 
 Telemedicine and remote-reporting platform for healthcare networks in Brazil and LATAM.
 
-- Sustain **2,000+ signed reports/month across 42 clinics and 10+ cardiologists** with zero cross-tenant
+- Sustain **5,000+ signed reports/month across 53 clinics and 10+ cardiologists** with zero cross-tenant
   data leakage, by designing a **multi-tenant** architecture with per-clinic isolation and role-based
   access control.
 - Collapsed the *upload → review → signature* cycle into a single operational flow, by shipping an ops
@@ -88,7 +88,7 @@ Netflix-style learning platform with study tracks and an integrated video player
 ## Experience
 
 **Freelance Full-Stack Developer** — IMACARDIOS · `May/2026 – present`
-- Delivered and now operate a commercial production product used by **42 clinics**, owning the whole
+- Delivered and now operate a commercial production product used by **53 clinics**, owning the whole
   cycle as a team of two: requirements with the client, architecture, implementation, deployment and iteration.
 
 **Mairinque City Hall** — Software Development & IT Intern · `Feb/2025 – Dec/2026`
