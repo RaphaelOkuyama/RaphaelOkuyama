@@ -20,12 +20,12 @@
 
 ## Raphael Okuyama — Desenvolvedor Full-Stack (TypeScript · Next.js · NestJS)
 
-Construo e mantenho **software em produção com usuário real pagando**: hoje sou o desenvolvedor full-stack
-da **IMACARDIOS**, plataforma B2B de telecardiologia que roda em 42 clínicas e assina mais de 2.000 laudos
-por mês. Formando em Engenharia de Computação pela FACENS (Dez/2026), com foco em Clean Architecture,
+Construo e mantenho **software em produção com usuário real pagando**: hoje desenvolvo, em dupla,
+a **IMACARDIOS**, plataforma B2B de telecardiologia que roda em 42 clínicas e assina mais de 2.000 laudos
+por mês. Formado em Engenharia de Computação pela FACENS (Dez/2026), com foco em Clean Architecture,
 testes automatizados e segurança sob LGPD.
 
-> 🟢 **Disponível para estágio full-stack e projetos freelance.**
+> 🟢 **Disponível para vaga júnior full-stack, CLT ou PJ.**
 > Melhor caminho de contato: [LinkedIn](https://www.linkedin.com/in/raphael-okuyama/) ou [e-mail](mailto:raphaelokuyama123@gmail.com).
 
 ---
@@ -86,11 +86,11 @@ Plataforma de ensino no estilo Netflix, com trilhas de estudo e player integrado
 
 ## Experiência
 
-**Desenvolvedor Full-Stack Freelance** — IMACARDIOS · `2026 – atual`
-- Entreguei e opero um produto comercial em produção usado por **42 clínicas**, conduzindo sozinho o ciclo
+**Desenvolvedor Full-Stack Freelance** — IMACARDIOS · `Mai/2026 – atual`
+- Entreguei e opero um produto comercial em produção usado por **42 clínicas**, conduzindo em dupla o ciclo
   completo: levantamento de requisitos com o cliente, arquitetura, implementação, deploy e evolução.
 
-**Prefeitura de Mairinque** — Estagiário de Desenvolvimento de Software e TI · `Fev/2025 – atual`
+**Prefeitura de Mairinque** — Estagiário de Desenvolvimento de Software e TI · `Fev/2025 – Dez/2026`
 - Reduzi em **~70%** o tempo de geração de contratos administrativos, automatizando o processo com um
   script em **Python**.
 - Derrubei o volume de chamados no GLPI de **60+ para menos de 10 por mês (−83%)**, atacando as causas
@@ -154,7 +154,7 @@ Plataforma de ensino no estilo Netflix, com trilhas de estudo e player integrado
 
 ## Formação
 
-- **Engenharia de Computação** — Centro Universitário FACENS · conclusão **Dez/2026**
+- **Engenharia de Computação** — Centro Universitário FACENS · concluído em **Dez/2026**
 - **OneBitCode — Formação Full-Stack** · React, TypeScript, Next.js, Node.js, REST/MVC, SQL + Prisma, Git
 - **Fundação Bradesco** — Inteligência Artificial: Fundamentos
 - **Idiomas** — Português (nativo) · Inglês (B1)

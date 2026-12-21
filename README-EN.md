@@ -20,12 +20,12 @@
 
 ## Raphael Okuyama — Full-Stack Developer (TypeScript · Next.js · NestJS)
 
-I build and run **production software with real paying users**: I'm the full-stack developer behind
+I build and run **production software with real paying users**: I'm one of the two developers behind
 **IMACARDIOS**, a B2B tele-cardiology platform running in 42 clinics and signing 2,000+ medical reports
-a month. Computer Engineering senior at FACENS, Brazil (graduating Dec/2026), focused on Clean
+a month. Computer Engineering graduate from FACENS, Brazil (Dec/2026), focused on Clean
 Architecture, automated testing and healthcare-grade data protection (Brazilian LGPD).
 
-> 🟢 **Open to full-stack internships and freelance work.**
+> 🟢 **Open to junior full-stack roles, full-time or contract.**
 > Best way to reach me: [LinkedIn](https://www.linkedin.com/in/raphael-okuyama/) or [email](mailto:raphaelokuyama123@gmail.com).
 
 ---
@@ -87,11 +87,11 @@ Netflix-style learning platform with study tracks and an integrated video player
 
 ## Experience
 
-**Freelance Full-Stack Developer** — IMACARDIOS · `2026 – present`
+**Freelance Full-Stack Developer** — IMACARDIOS · `May/2026 – present`
 - Delivered and now operate a commercial production product used by **42 clinics**, owning the whole
-  cycle alone: requirements with the client, architecture, implementation, deployment and iteration.
+  cycle as a team of two: requirements with the client, architecture, implementation, deployment and iteration.
 
-**Mairinque City Hall** — Software Development & IT Intern · `Feb/2025 – present`
+**Mairinque City Hall** — Software Development & IT Intern · `Feb/2025 – Dec/2026`
 - Cut administrative contract generation time by **~70%**, by automating the process with a **Python**
   script.
 - Dropped GLPI ticket volume from **60+ to fewer than 10 per month (−83%)**, by fixing recurring root
@@ -155,7 +155,7 @@ Netflix-style learning platform with study tracks and an integrated video player
 
 ## Education
 
-- **BSc Computer Engineering** — Centro Universitário FACENS · graduating **Dec/2026**
+- **BSc Computer Engineering** — Centro Universitário FACENS · graduated **Dec/2026**
 - **OneBitCode — Full-Stack Program** · React, TypeScript, Next.js, Node.js, REST/MVC, SQL + Prisma, Git
 - **Fundação Bradesco** — Artificial Intelligence: Fundamentals
 - **Languages** — Portuguese (native) · English (B1)
